@@ -1,5 +1,7 @@
 *﻿pyLSEx User Manual*
 
+![[https://github.com/LSEx/pyLSEx/blob/master/pyLSEx_LOGO.bmp]]!
+
 version: 1.0  
 January 2017
 
