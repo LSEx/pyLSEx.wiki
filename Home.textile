@@ -5,7 +5,7 @@ January 2017
 
 pyLSEx was designed by Michael Lindner and Doug Saddy and programmed by Michael Lindner
 
-Contact: l-s-ex@gmx.co.uk
+Contact: 
 University of Reading, United Kingdom
 Center for Integrative Neuroscience and Neurodynamics
 https://www.reading.ac.uk/cinn/cinn-home.aspx
