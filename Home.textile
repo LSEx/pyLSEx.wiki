@@ -1,13 +1,14 @@
 *﻿pyLSEx User Manual*
 
-![[https://github.com/LSEx/pyLSEx/blob/master/pyLSEx_LOGO.bmp]]!
+[[https://github.com/LSEx/pyLSEx/blob/master/pyLSEx_LOGO.bmp]]
+
 
 version: 1.0  
 January 2017
 
 pyLSEx was designed by Michael Lindner and Doug Saddy and programmed by Michael Lindner
 
-Contact: 
+Contact: [[https://github.com/LSEx/pyLSEx/blob/master/contact.png]]
 University of Reading, United Kingdom
 Center for Integrative Neuroscience and Neurodynamics
 https://www.reading.ac.uk/cinn/cinn-home.aspx
