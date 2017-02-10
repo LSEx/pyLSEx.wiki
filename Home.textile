@@ -179,6 +179,9 @@ After setting up all parameters, you simply need to press the Modify L-system bu
 The loaded L-system will be modified and saved in the output files. 
 
 
+Author: Michael Lindner
+
+
 
 
 
